@@ -1,3 +1,3 @@
-Welcome to the LQWidgets wiki!
+Welcome to the LQ wiki!
 
-See the [project roadmap](../Roadmap).
+See the [project roadmap](Roadmap).
