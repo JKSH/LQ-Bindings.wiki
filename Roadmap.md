@@ -4,18 +4,14 @@ Short-term
 ----------
 * Support more native LabVIEW types:
     * Paths
-    * Colours
     * Timestamps
     * Waveforms?
-		
+
 * Polish the API and engine
     * Mark "required" terminals
     * Set default input values
-    * Support freeing resources and disconnecting signals, without having to shut down the engine
-    * Fix memory leaks
-    * Enable property nodes for non-QObjects
-    * Flesh out the styling API
-		
+    * Support disconnecting signals without having to shut down the engine
+
 * Add and develop widgets
     * Achieve feature parity with native LabVIEW graphs/charts
     * Add LED indicators
@@ -25,15 +21,10 @@ Short-term
 
 Medium-term
 -----------
-* Support development on 64-bit LabVIEW on Windows
-    * (Should only involve compiling the C++ code with a 64-bit compiler, and linking against the 64-bit version of labviewv.lib)
-	
 * Support development on 32-bit and 64-bit LabVIEW on Linux
     * (Should only involve compiling the C++ code on Linux)
     * Add the Qt X11 Extras module
 	
-* Support deployment on Linux RT targets with embedded UI (e.g. cRIO-9030)
-
 * Add other technologies from current modules
     * Model/View framework with lists, tables and trees
     * Animation framework
@@ -69,12 +60,8 @@ Long-term (depends on demand and ability)
 * Support other GUI technologies from Qt
     * [Graphics View Framework](http://doc.qt.io/qt-5/graphicsview.html): For interactive 2D scenes which can support lots of objects
     * [Qt Quick](http://doc.qt.io/qt-5/qmlapplications.html): For hardware-accelerated, fluid, animated GUIs (à la mobile phones/tablets)
-	
-* Support OS X
+
+* Support macOS
     * (More complicated than Linux -- if it's even possible at all -- due to restrictions in Apple's Cocoa framework)
-	
-* Hook into the Qt Company's commercial offerings. In particular:
-    * 2D Charts: https://www.youtube.com/watch?v=CzY2ztPjbks
-    * 3D Data Visualization: https://www.youtube.com/watch?v=hZe5hzQY8ow
-        * NOTE: From Qt 5.7 onwards, Qt Commercial Charts and Qt Data Visualization will also be licensed under the GPLv3
-    * Look into providing commercial licenses, for those who don’t want to (or can't) use (L)GPL'ed software.
+
+* Look into providing commercial licenses, for those who don’t want to (or can't) use (L)GPL'ed software.
